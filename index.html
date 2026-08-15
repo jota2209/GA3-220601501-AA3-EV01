@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="X-UA-Compatible" content="ie=edge" />
+<title>Markmap</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-family: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+    'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+#mindmap {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+.markmap-dark {
+  background: #27272a;
+  color: white;
+}
+</style>
+<link rel="stylesheet" href="https://unpkg.com/markmap-toolbar@0.18.12/dist/style.css">
+</head>
+<body>
+<svg id="mindmap"></svg>
+<script src="https://unpkg.com/d3@7.9.0/dist/d3.min.js"></script><script src="https://unpkg.com/markmap-view@0.18.12/dist/browser/index.js"></script><script src="https://unpkg.com/markmap-toolbar@0.18.12/dist/index.js"></script><script>(r => {
+              setTimeout(r);
+            })(function renderToolbar() {
+  const {
+    markmap,
+    mm
+  } = window;
+  const {
+    el
+  } = markmap.Toolbar.create(mm);
+  el.setAttribute('style', 'position:absolute;bottom:20px;right:20px');
+  document.body.append(el);
+})</script><script>((getMarkmap, getOptions, root2, jsonOptions) => {
+              const markmap = getMarkmap();
+              window.mm = markmap.Markmap.create(
+                "svg#mindmap",
+                (getOptions || markmap.deriveOptions)(jsonOptions),
+                root2
+              );
+              if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+                document.documentElement.classList.add("markmap-dark");
+              }
+            })(() => window.markmap,null,{"content":"&#x1f30d; Planes y Acciones en Medio Ambiente y SST","children":[{"content":"&#x1f331; 1. Medio Ambiente (SGA)","children":[{"content":"&#x1f4cb; Planificaci&#xf3;n","children":[{"content":"Identificaci&#xf3;n de aspectos e impactos ambientales","children":[],"payload":{"tag":"li","lines":"8,9"}},{"content":"Definici&#xf3;n de objetivos y metas ambientales","children":[],"payload":{"tag":"li","lines":"9,10"}}],"payload":{"tag":"h3","lines":"7,8"}},{"content":"&#x267b;&#xfe0f; Programas de Acci&#xf3;n","children":[{"content":"Programa de eficiencia energ&#xe9;tica","children":[],"payload":{"tag":"li","lines":"11,12"}},{"content":"Programa de uso eficiente del agua","children":[],"payload":{"tag":"li","lines":"12,13"}},{"content":"Programa de manejo integral de residuos s&#xf3;lidos","children":[],"payload":{"tag":"li","lines":"13,14"}},{"content":"Programa de control de emisiones atmosf&#xe9;ricas","children":[],"payload":{"tag":"li","lines":"14,15"}}],"payload":{"tag":"h3","lines":"10,11"}},{"content":"&#x2699;&#xfe0f; Control Operacional","children":[{"content":"Requisitos ambientales para contratistas y proveedores","children":[],"payload":{"tag":"li","lines":"16,17"}},{"content":"Instrucciones para uso racional de materias primas","children":[],"payload":{"tag":"li","lines":"17,18"}},{"content":"Protocolos de operaci&#xf3;n segura para sustancias peligrosas","children":[],"payload":{"tag":"li","lines":"18,19"}}],"payload":{"tag":"h3","lines":"15,16"}},{"content":"&#x1f6a8; Preparaci&#xf3;n ante Emergencias","children":[{"content":"Planos, kits ambientales y sistemas de alarma","children":[],"payload":{"tag":"li","lines":"20,21"}},{"content":"Protocolos de contenci&#xf3;n de derrames e incendios","children":[],"payload":{"tag":"li","lines":"21,22"}}],"payload":{"tag":"h3","lines":"19,20"}},{"content":"&#x1f4ca; Evaluaci&#xf3;n y Monitoreo","children":[{"content":"Indicadores clave (KPIs) de consumo y vertimientos","children":[],"payload":{"tag":"li","lines":"23,24"}},{"content":"Auditor&#xed;as internas ambientales","children":[],"payload":{"tag":"li","lines":"24,26"}}],"payload":{"tag":"h3","lines":"22,23"}}],"payload":{"tag":"h2","lines":"6,7"}},{"content":"&#x1f6e1;&#xfe0f; 2. Seguridad y Salud en el Trabajo (SST)","children":[{"content":"&#x1f4dd; Planificaci&#xf3;n y Riesgos","children":[{"content":"Diagn&#xf3;stico de salud y seguridad","children":[],"payload":{"tag":"li","lines":"28,29"}},{"content":"Matriz de identificaci&#xf3;n de peligros (IPER - GTC 45)","children":[],"payload":{"tag":"li","lines":"29,30"}},{"content":"Plan de trabajo anual en SST","children":[],"payload":{"tag":"li","lines":"30,31"}}],"payload":{"tag":"h3","lines":"27,28"}},{"content":"&#x1f6e0;&#xfe0f; Control Operacional (Jerarqu&#xed;a)","children":[{"content":"Eliminaci&#xf3;n y sustituci&#xf3;n del peligro","children":[],"payload":{"tag":"li","lines":"32,33"}},{"content":"Controles de ingenier&#xed;a y administrativos","children":[],"payload":{"tag":"li","lines":"33,34"}},{"content":"Suministro y uso de Elementos de Protecci&#xf3;n Personal (EPP)","children":[],"payload":{"tag":"li","lines":"34,35"}},{"content":"Protocolos para tareas cr&#xed;ticas y trabajos en alturas","children":[],"payload":{"tag":"li","lines":"35,36"}}],"payload":{"tag":"h3","lines":"31,32"}},{"content":"&#x1f198; Respuesta a Emergencias (PPPRE)","children":[{"content":"Conformaci&#xf3;n y entrenamiento de brigadas","children":[],"payload":{"tag":"li","lines":"37,38"}},{"content":"Definici&#xf3;n de rutas de evacuaci&#xf3;n y simulacros peri&#xf3;dicos","children":[],"payload":{"tag":"li","lines":"38,39"}},{"content":"Reporte e investigaci&#xf3;n de incidentes y ATEL","children":[],"payload":{"tag":"li","lines":"39,40"}}],"payload":{"tag":"h3","lines":"36,37"}},{"content":"&#x1f4c8; Seguimiento y Medici&#xf3;n","children":[{"content":"Inspecciones de seguridad peri&#xf3;dicas","children":[],"payload":{"tag":"li","lines":"41,42"}},{"content":"&#xcd;ndices de accidentalidad y ausentismo laboral","children":[],"payload":{"tag":"li","lines":"42,43"}},{"content":"Auditor&#xed;as de cumplimiento legal y normativo","children":[],"payload":{"tag":"li","lines":"43,44"}},{"content":"Evaluaciones m&#xe9;dicas ocupacionales","children":[],"payload":{"tag":"li","lines":"44,46"}}],"payload":{"tag":"h3","lines":"40,41"}}],"payload":{"tag":"h2","lines":"26,27"}},{"content":"&#x1f464; Datos del Aprendiz","children":[{"content":"<strong>Nombre:</strong> Jos&#xe9; Roberto P&#xe9;rez Cano","children":[],"payload":{"tag":"li","lines":"47,48"}},{"content":"<strong>Programa:</strong> Tgo. en Gesti&#xf3;n e Implementaci&#xf3;n de Bases de Datos","children":[],"payload":{"tag":"li","lines":"48,49"}},{"content":"<strong>Ficha:</strong> 3466363","children":[],"payload":{"tag":"li","lines":"49,50"}},{"content":"<strong>Lugar y Fecha:</strong> Cali, Colombia - 14 de agosto de 2026","children":[],"payload":{"tag":"li","lines":"50,51"}}],"payload":{"tag":"h2","lines":"46,47"}}],"payload":{"tag":"h1","lines":"5,6"}},{"colorFreezeLevel":2})</script>
+</body>
+</html>
