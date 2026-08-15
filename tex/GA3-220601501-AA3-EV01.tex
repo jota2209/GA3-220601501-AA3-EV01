@@ -1,0 +1,123 @@
+% C1 Inicio del Preámbulo
+
+% C1.1 Definición de la Clase de Documento
+\documentclass[12pt, doc]{apa7} % <--- Define el tipo de documento y el tamaño de fuente (12 pt)
+
+% C1.2 Configuración de Idioma y Fuentes
+\usepackage[utf8]{inputenc} % <--- Soporte para caracteres especiales y tildes
+\usepackage[spanish]{babel} % <--- Configura el documento y los términos del sistema al español
+\usepackage{fontspec} % <--- Gestor avanzado para la carga de fuentes del sistema
+\setmainfont{Times New Roman} % <--- Obliga a usar Times New Roman como tipografía principal
+
+% C1.3 Geometría y Maquetación de la Página
+\usepackage[left=1in,right=1in,top=1in,bottom=1in]{geometry} % <--- Definición de márgenes estándar según APA 7
+\usepackage{setspace} % <--- Control milimétrico sobre el interlineado del documento
+\parindent=0.5in % <--- Define la sangría de los párrafos siguiendo las reglas APA
+
+% C1.4 Elementos Visuales y Manejo de Color
+\usepackage{graphicx} % <--- Mantenido de forma básica por si necesitas logos
+\usepackage{xcolor} % <--- Soporte para la gestión y creación de colores
+
+% C1.5 Hipervínculos y Navegación del Documento
+\usepackage{csquotes} % <--- Requerido por biblatex y spanish babel
+\usepackage{hyperref} % <--- Transforma el índice, URLs y referencias cruzadas en enlaces interactivos
+\hypersetup{
+	pdfborder={0 0 0}, % <--- Elimina por completo los bordes rojos predeterminados de los enlaces
+	colorlinks=true,
+	linkcolor=black, % Deja el índice y referencias cruzadas internas en texto negro
+	urlcolor=blue,   % Solo las URLs externas se mostrarán en azul
+	citecolor=black  % Citas en texto negro
+}
+
+% C1.6 Metadatos y Afiliación Académica
+\title{} % <--- Contenedor del título (Se deja vacío debido al diseño de portada manual)
+\author{} % <--- Contenedor del autor (Se deja vacío debido al diseño de portada manual)
+\shorttitle{} % <--- Título corto para el encabezado (Se deja vacío por la portada manual)
+\affiliation{ % <--- Contenedor nativo de metadatos de afiliación institucional de APA
+	SENA - Centro de Electricidad, Electrónica y Telecomunicaciones \\
+	Tgo. en Gestión e Implementación de Bases de Datos - 3466363 \\
+	14 de agosto de 2026
+}
+
+% C1.7 Configuración de bibliografía
+\usepackage[style=apa, backend=biber]{biblatex}
+\addbibresource{referencias.bib}
+
+% ---------------------- FIN DEL PREAMBULO --------------------------------------------------
+
+%Cuerpo del documento
+\begin{document}
+	% --- PORTADA MANUAL ---
+	\begin{titlepage}
+		\centering
+		\setstretch{1.5} % Espaciado un poco más cerrado para la portada
+		
+		{\Large\bfseries GA3-220601501-AA3-EV01. Mapa mental respecto a los planes y acciones establecidos en medio ambiente y SST \par} % Título en negrita y grande
+		
+		\vspace{5.5cm} % Espacio entre título y autores
+		
+		{\large \textbf{Presentado por:} \par}
+		\vspace{0.3cm}
+		
+		José Roberto Pérez Cano \\
+		
+		\vfill % Empuja el resto del texto hacia la parte inferior de la página
+		
+		SENA - Centro de Electricidad, Electrónica y Telecomunicaciones \\
+		Tgo. en Gestión e Implementación de Bases de Datos - 3466363 \\
+		
+		\vspace{1cm}
+		
+		\textbf{Instructor:} \\
+		Nubia Marcela Benitez López
+		
+		\vspace{1.5cm}
+		
+		14 de agosto de 2026 \par
+		
+	\end{titlepage}
+	% --- FIN DE LA PORTADA ---
+	
+	\newpage
+	\setstretch{1.15} % Un espaciado más cómodo para el índice
+	\tableofcontents % <--- Este comando genera la tabla automáticamente
+	\newpage
+	\doublespacing
+	
+	% --- INTRODUCCIÓN ---
+	\section{Introducción}
+	La integración efectiva de los Sistemas de Gestión Ambiental (SGA) y del Sistema de Gestión de la Seguridad y Salud en el Trabajo (SG-SST) requiere de una planificación estructurada y orientada al cumplimiento de los marcos normativos vigentes. Para garantizar un entorno laboral seguro y mitigar el impacto ambiental de las operaciones organizacionales, es indispensable aplicar estrategias de control bajo el ciclo de mejora continua PHVA (Planificar, Hacer, Verificar, Actuar) \parencite{decreto1072}.
+	
+	El presente documento aborda la consolidación de estos planes y acciones a través de la metodología de aprendizaje visual mediante un mapa mental. Esta herramienta gráfica permite estructurar de forma jerárquica y simplificada los componentes críticos del monitoreo ambiental (como la eficiencia de recursos y el manejo de residuos) y los protocolos de seguridad laboral (identificación de peligros, jerarquía de controles y respuesta a emergencias), facilitando así su comprensión y socialización dentro de los equipos de trabajo operacionales.
+	
+	\section{Desarrollo del Mapa Mental}
+	El mapa mental se ha estructurado dividiendo el núcleo central en dos grandes ejes temáticos fundamentales para la gestión organizacional:
+	
+	\begin{enumerate}
+		\item \textbf{Medio Ambiente (SGA):} Contempla las etapas de planificación estratégica, la implementación de programas de acción (energía, agua, emisiones y residuos sólidos), el establecimiento de controles operacionales sobre proveedores y recursos, y el seguimiento a través de indicadores clave de desempeño (KPIs) y auditorías \parencite{sena2025legislacion}.
+		\item \textbf{Seguridad y Salud en el Trabajo (SST):} Abarca desde la planificación diagnóstica basada en la matriz IPER (GTC 45) \parencite{gtc45}, la aplicación estricta de la jerarquía de controles operativos, hasta la articulación del Plan de Prevención, Preparación y Respuesta ante Emergencias (PPPRE) y los mecanismos de medición de accidentalidad.
+	\end{enumerate}
+	
+	\section{Enlace al Repositorio del Producto Digital}
+	El mapa mental fue realizado mediante Markmap, herramienta que mediante sintaxis Markdown permite renderizar mapas mentales y exportar a html interactivo mediante navegador (Descargar y abrir archivo .html en navegador de preferencia)
+	
+	Puede acceder a la visualización interactiva del mapa mental y a los archivos fuente (.md / .pdf) alojados en el repositorio de GitHub a través del siguiente enlace:
+	
+	\vspace{0.5cm}
+	\begin{center}
+		\href{https://github.com/JoseRobertoPerez/SENA-SGA-SST-MapaMental}{→ Click aquí para acceder al Repositorio del Mapa Mental ←}
+	\end{center}
+	\vspace{0.5cm}
+	
+	\section{Conclusiones}
+	\begin{itemize}
+		\item El empleo de mapas mentales como herramienta didáctica y organizacional simplifica el análisis de lineamientos técnicos extensos, permitiendo que las políticas ambientales y de SST sean interiorizadas de manera mucho más rápida e intuitiva por todos los niveles de una organización.
+		\item La estructuración de planes en el SGA demuestra que el control operacional no solo se limita a reaccionar ante contingencias, sino que se fundamenta en programas proactivos (uso eficiente de agua y energía) y en el seguimiento constante del desempeño a través de indicadores verificables.
+		\item En el ámbito del SG-SST, quedó evidenciado que el núcleo de la prevención recae en una correcta matriz de identificación de peligros y en la aplicación estricta de la jerarquía de controles operativos (eliminación, sustitución, controles de ingeniería y administrativos), relegando los Elementos de Protección Personal (EPP) como la última barrera de defensa.
+	\end{itemize}
+	
+	\nocite{*} % Muestra todas las referencias del .bib
+	\newpage
+	\printbibliography[title={Bibliografía}]
+	
+\end{document}
